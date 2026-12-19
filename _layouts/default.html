@@ -73,6 +73,42 @@
     .pf-menu-toggle { padding: 8px; }
   }
   @media (max-width: 760px) { .pf-container { padding-left: 20px !important; padding-right: 20px !important; } .pf-grid-2 { grid-template-columns: 1fr !important; gap: 32px !important; } .pf-grid-3 { grid-template-columns: 1fr !important; } .pf-hero { padding-top: 40px !important; padding-bottom: 32px !important; } .pf-hero-h1 { font-size: 36px !important; } .pf-h2 { font-size: 28px !important; } .pf-h2-lg { font-size: 30px !important; } .pf-hero-shot { transform: none !important; } .pf-swap-first { order: 2 !important; } .pf-privacy-card { padding: 32px 24px !important; } .pf-cta-card { padding: 40px 20px !important; } .pf-section { padding-top: 40px !important; padding-bottom: 40px !important; } .pf-footer-inner { flex-direction: column !important; align-items: flex-start !important; } }
+  .pf-snow[hidden], .pf-snow-toggle[hidden] { display: none; }
+  .pf-snow { position: fixed; inset: 0; z-index: 10; overflow: hidden; pointer-events: none; }
+  .pf-snowflake {
+    position: absolute;
+    top: -28px;
+    left: var(--left);
+    color: #3893c4;
+    font: var(--size)/1 "Segoe UI Symbol", sans-serif;
+    opacity: var(--opacity);
+    animation: pf-snowfall var(--duration) linear var(--delay) infinite;
+  }
+  .pf-snowflake:nth-child(even) { color: #fff; text-shadow: 0 0 3px #3893c4; }
+  @keyframes pf-snowfall {
+    50% { transform: translate(24px, calc(50dvh + 28px)) rotate(90deg); }
+    100% { transform: translate(-16px, calc(100dvh + 56px)) rotate(180deg); }
+  }
+  .pf-snow-toggle {
+    position: fixed;
+    right: 12px;
+    bottom: 12px;
+    z-index: 20;
+    min-height: 32px;
+    padding: 5px 10px;
+    border: 1px solid #DCE1E8;
+    border-radius: 999px;
+    background: #fff;
+    color: #36556B;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .pf-snow-toggle:focus-visible { outline: 2px solid #00A3FF; outline-offset: 3px; }
+  @media (max-width: 760px) { .pf-snowflake:nth-child(3n) { display: none; } }
+  @media (prefers-reduced-motion: reduce), print {
+    .pf-snow, .pf-snow-toggle { display: none; }
+  }
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MK51K74FCZ"></script>
 <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-MK51K74FCZ');</script>
@@ -84,5 +120,39 @@
   {{ content }}
   {% include footer.html %}
 </div>
+<div class="pf-snow" aria-hidden="true" hidden>
+  {% for flake in (1..28) %}
+    {% assign left = flake | times: 37 | modulo: 100 %}
+    {% assign size = flake | times: 7 | modulo: 13 | plus: 8 %}
+    {% assign duration = flake | times: 13 | modulo: 19 | plus: 12 %}
+    {% assign delay = flake | times: 11 | modulo: duration %}
+    {% assign opacity = flake | modulo: 4 | times: 0.1 | plus: 0.25 %}
+    <span class="pf-snowflake" style="--left:{{ left }}%; --size:{{ size }}px; --duration:{{ duration }}s; --delay:-{{ delay }}s; --opacity:{{ opacity }};">&#10052;&#65038;</span>
+  {% endfor %}
+</div>
+<button class="pf-snow-toggle" type="button" hidden>Hide snow</button>
+<script>
+  (() => {
+    const snow = document.querySelector('.pf-snow');
+    const toggle = document.querySelector('.pf-snow-toggle');
+    let snowHidden = false;
+
+    try { snowHidden = sessionStorage.getItem('pf-snow-hidden') === 'true'; } catch {}
+
+    function updateSnow() {
+      snow.hidden = snowHidden;
+      toggle.textContent = snowHidden ? 'Show snow' : 'Hide snow';
+    }
+
+    toggle.addEventListener('click', () => {
+      snowHidden = !snowHidden;
+      updateSnow();
+      try { sessionStorage.setItem('pf-snow-hidden', String(snowHidden)); } catch {}
+    });
+
+    updateSnow();
+    toggle.hidden = false;
+  })();
+</script>
 </body>
 </html>
