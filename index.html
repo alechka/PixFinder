@@ -9,27 +9,27 @@ description: PixFinder searches and organizes your entire image collection with 
 </script>
 
   <!-- HERO -->
-  <div style="position:relative; background:radial-gradient(1200px 500px at 70% -5%, #E1F4FF 0%, rgba(225,244,255,0) 60%), #FBFBFD;">
-    <div class="pf-container pf-hero pf-grid-2" style="max-width:1180px; margin:0 auto; padding:72px 32px 48px; display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center;">
+  <div class="pf-hero-wrap">
+    <div class="pf-container pf-hero pf-grid-2">
       <div class="pf-hero-content">
         <div class="pf-hero-copy">
-        <div style="display:inline-flex; align-items:center; gap:8px; background:#E1F4FF; color:#00A3FF; padding:6px 13px; border-radius:100px; font-size:13px; font-weight:600; margin-bottom:22px;">
-          <span style="width:6px; height:6px; border-radius:50%; background:#00A3FF;"></span>
+        <div class="pf-availability">
+          <span class="pf-availability-dot"></span>
           100% Offline · AI + OCR · Windows 10+
         </div>
-        <h1 class="pf-hero-h1" style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:56px; line-height:1.04; letter-spacing:-0.03em; margin:0 0 20px; text-wrap:balance;">
+        <h1 class="pf-h1 pf-hero-title">
           Find any image by typing what you see
         </h1>
-        <p style="font-size:19px; line-height:1.55; color:#4A5361; max-width:480px; margin:0 0 32px;">
+        <p class="pf-hero-description">
           PixFinder is photo search and management tool for your image collection. With OCR text recognition and AI-powered visual and similar picture search you can find meme, screenshot, family photo, receipt or that from three years ago without remembering the filename
         </p>
         </div>
-        <div class="pf-hero-download" style="display:flex; align-items:center; gap:14px;">
-          <a class="pf-download-store" href="https://apps.microsoft.com/detail/9n7h2s8qfns6" target="_blank" rel="noopener">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="#fff" style="flex-shrink:0;" aria-hidden="true"><path d="M3 5.6L10.2 4.6V11.4H3V5.6ZM11.2 4.4L21 3V11.4H11.2V4.4ZM3 12.4H10.2V19.2L3 18.2V12.4ZM11.2 12.4H21V21L11.2 19.6V12.4Z"></path></svg>
+        <div class="pf-hero-download">
+          <a class="pf-button pf-button-primary" href="https://apps.microsoft.com/detail/9n7h2s8qfns6" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M3 5.6L10.2 4.6V11.4H3V5.6ZM11.2 4.4L21 3V11.4H11.2V4.4ZM3 12.4H10.2V19.2L3 18.2V12.4ZM11.2 12.4H21V21L11.2 19.6V12.4Z"></path></svg>
             Microsoft Store
           </a>
-          <a class="pf-download-installer" href="https://get.microsoft.com/installer/download/9N7H2S8QFNS6?referrer=appbadge&cid=site">
+          <a class="pf-button pf-button-secondary" href="https://get.microsoft.com/installer/download/9N7H2S8QFNS6?referrer=appbadge&cid=site">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4a1 1 0 001 1h12a1 1 0 001-1v-4"></path></svg>
             Download
           </a>
@@ -37,201 +37,201 @@ description: PixFinder searches and organizes your entire image collection with 
       </div>
 
       <!-- App screenshot -->
-      <div class="pf-hero-visual" style="position:relative; perspective:1600px;">
-        <img class="pf-hero-shot" data-zoom="1" data-full="assets/pixfinder-main.webp" src="assets/pixfinder-main-small.webp" width="1000" height="562" alt="PixFinder app searching an image library" style="cursor:zoom-in; display: block; width: 100%; height: auto; border-radius: 4px; box-shadow: 0 30px 70px -24px rgba(20,26,45,0.34); transform: rotateY(-12deg) rotateX(3deg) rotateZ(1deg); transform-origin: left center; border-width: 1px; border-style: solid; border-color: rgba(20,26,45,0.06)">
+      <div class="pf-hero-visual">
+        <img class="pf-hero-shot pf-zoom-image" data-zoom="1" data-full="assets/pixfinder-main.webp" src="assets/pixfinder-main-small.webp" width="1000" height="562" alt="PixFinder app searching an image library">
       </div>
     </div>
 
     <!-- trust strip -->
-    <div class="pf-container" style="max-width:1180px; margin:0 auto; padding:8px 32px 48px;">
-      <div style="display:flex; gap:36px; flex-wrap:wrap; align-items:center; padding-top:32px; border-top:1px solid #EAECF2;">
-        <span style="font-size:13px; color:#9AA2AF; font-weight:600;">BUILT FOR</span>
-        <span style="font-size:15px; color:#5A6472;">Photo Archive</span>
-        <span style="font-size:15px; color:#5A6472;">Screenshots</span>
-        <span style="font-size:15px; color:#5A6472;">Receipts &amp; Invoices</span>
-        <span style="font-size:15px; color:#5A6472;">Memes</span>
-        <span style="font-size:15px; color:#5A6472;">Lecture slides</span>
-        <span style="font-size:15px; color:#5A6472;">Scanned documents</span>
-        <span style="font-size:15px; color:#5A6472;">Design mockups</span>
+    <div class="pf-container pf-trust-section">
+      <div class="pf-trust-strip">
+        <span class="pf-trust-label">BUILT FOR</span>
+        <span>Photo Archive</span>
+        <span>Screenshots</span>
+        <span>Receipts &amp; Invoices</span>
+        <span>Memes</span>
+        <span>Lecture slides</span>
+        <span>Scanned documents</span>
+        <span>Design mockups</span>
       </div>
     </div>
   </div>
 
   <!-- FEATURES: two big alternating blocks -->
-  <div id="features" class="pf-container" style="max-width:1180px; margin:0 auto; padding:32px 32px 40px;">
-    <div style="text-align:center; margin-bottom:56px;">
-      <div style="font-size:14px; font-weight:700; color:#00A3FF; letter-spacing:0.08em; margin-bottom:12px;">WAYS TO SEARCH IMAGES</div>
-      <h2 class="pf-h2-lg" style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:40px; letter-spacing:-0.02em; margin:0;">It understands content, not filenames</h2>
+  <div id="features" class="pf-container pf-feature-searches">
+    <div class="pf-section-heading">
+      <div class="pf-eyebrow">WAYS TO SEARCH IMAGES</div>
+      <h2 class="pf-h2-lg">It understands content, not filenames</h2>
     </div>
 
     <!-- AI block -->
-    <div class="pf-grid-2" style="display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; margin-bottom:64px;">
+    <div class="pf-grid-2 pf-feature-row">
       <div>
-        <div style="display:inline-flex; width:48px; height:48px; border-radius:13px; background:#E1F4FF; align-items:center; justify-content:center; margin-bottom:20px;">
+        <div class="pf-feature-icon">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00A3FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5 13.9 11.4 12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"></path><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z"></path></svg>
         </div>
-        <h3 style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:28px; letter-spacing:-0.02em; margin:0 0 14px;">AI Vision Search</h3>
-        <p style="font-size:17px; line-height:1.6; color:#4A5361; margin:0 0 20px;">
-          Instantly find images by describing them. Type <em style="font-style:normal; font-weight:600; color:#0F1115;">"beach with white sand",</em> <em style="font-style:normal; font-weight:600; color:#0F1115;">"blue sneaker mockup,"</em> or <em style="font-style:normal; font-weight:600; color:#0F1115;">"boarding pass"</em> and get the photo, design, or travel doc.
+        <h3 class="pf-h3 pf-feature-title">AI Vision Search</h3>
+        <p class="pf-feature-description">
+          Instantly find images by describing them. Type <em>"beach with white sand",</em> <em>"blue sneaker mockup,"</em> or <em>"boarding pass"</em> and get the photo, design, or travel doc.
         </p>
-        <div style="display:flex; gap:9px; flex-wrap:wrap;">
-          <span style="background:#fff; border:1px solid #E6E8EE; border-radius:100px; padding:8px 14px; font-size:14px; color:#3A4353;">"woman screaming at cat"</span>
-          <span style="background:#fff; border:1px solid #E6E8EE; border-radius:100px; padding:8px 14px; font-size:14px; color:#3A4353;">"beach with white sand"</span>
+        <div class="pf-tag-list">
+          <span class="pf-search-example">"woman screaming at cat"</span>
+          <span class="pf-search-example">"beach with white sand"</span>
         </div>
       </div>
-      <img data-zoom="1" data-full="assets/pixfinder-ai-search.webp" src="assets/pixfinder-ai-search-small.webp" width="1000" height="561" alt="PixFinder AI search results" style="cursor:zoom-in; display:block; width:100%; height:auto; border-radius:4px; border:1px solid #E6E8EE; box-shadow:0 18px 44px -22px rgba(20,26,45,0.28);">
+      <img data-zoom="1" data-full="assets/pixfinder-ai-search.webp" src="assets/pixfinder-ai-search-small.webp" width="1000" height="561" alt="PixFinder AI search results" class="pf-zoom-image pf-feature-image">
     </div>
 
     <!-- OCR block -->
-    <div class="pf-grid-2" style="display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; margin-bottom:64px;">
-      <img class="pf-swap-first" data-zoom="1" data-full="assets/pixfinder-ocr-search.webp" src="assets/pixfinder-ocr-search-small.webp" width="1000" height="562" alt="PixFinder OCR text search results" style="cursor:zoom-in; display:block; width:100%; height:auto; border-radius:4px; border:1px solid #E6E8EE; box-shadow:0 18px 44px -22px rgba(20,26,45,0.28); order:0;">
+    <div class="pf-grid-2 pf-feature-row">
+      <img class="pf-swap-first pf-zoom-image pf-feature-image" data-zoom="1" data-full="assets/pixfinder-ocr-search.webp" src="assets/pixfinder-ocr-search-small.webp" width="1000" height="562" alt="PixFinder OCR text search results">
       <div>
-        <div style="display:inline-flex; width:48px; height:48px; border-radius:13px; background:#E1F4FF; align-items:center; justify-content:center; margin-bottom:20px;">
+        <div class="pf-feature-icon">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00A3FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5a1 1 0 011-1h2M20 7V5a1 1 0 00-1-1h-2M4 17v2a1 1 0 001 1h2M20 17v2a1 1 0 01-1 1h-2"></path><path d="M8 9h8M8 13h5"></path></svg>
         </div>
-        <h3 style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:28px; letter-spacing:-0.02em; margin:0 0 14px;">OCR Text Search</h3>
-        <p style="font-size:17px; line-height:1.6; color:#4A5361; margin:0 0 20px;">
+        <h3 class="pf-h3 pf-feature-title">OCR Text Search</h3>
+        <p class="pf-feature-description">
           Search any image by the text it contains: invoices, receipts, contracts, business cards, screenshots, whiteboard captures, serial numbers, and scanned documents. PixFinder indexes the text so you retrieve it in seconds.
         </p>
-        <div style="display:flex; gap:9px; flex-wrap:wrap;">
-          <span style="background:#fff; border:1px solid #E6E8EE; border-radius:100px; padding:8px 14px; font-size:14px; color:#3A4353;">"error code 0x80070"</span>
-          <span style="background:#fff; border:1px solid #E6E8EE; border-radius:100px; padding:8px 14px; font-size:14px; color:#3A4353;">"invoice #4471"</span>
+        <div class="pf-tag-list">
+          <span class="pf-search-example">"error code 0x80070"</span>
+          <span class="pf-search-example">"invoice #4471"</span>
         </div>
       </div>
     </div>
 
     <!-- SIMILAR IMAGE block -->
-    <div class="pf-grid-2" style="display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center;">
+    <div class="pf-grid-2 pf-feature-row">
       <div>
-        <div style="display:inline-flex; width:48px; height:48px; border-radius:13px; background:#E1F4FF; align-items:center; justify-content:center; margin-bottom:20px;">
+        <div class="pf-feature-icon">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00A3FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><path d="M17.5 14.5v6M14.5 17.5h6"></path></svg>
         </div>
-        <h3 style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:28px; letter-spacing:-0.02em; margin:0 0 14px;">Similar Image Search</h3>
-        <p style="font-size:17px; line-height:1.6; color:#4A5361; margin:0 0 20px;">
+        <h3 class="pf-h3 pf-feature-title">Similar Image Search</h3>
+        <p class="pf-feature-description">
           Found one image you like? Get every image like that. Perfect for tracking down duplicates and near-duplicates, gathering all the shots from the same moment or person, or finding other versions of a meme, mockup, or screenshot scattered across your folders.
         </p>
-        <div style="display:flex; gap:9px; flex-wrap:wrap;">
-          <span style="background:#fff; border:1px solid #E6E8EE; border-radius:100px; padding:8px 14px; font-size:14px; color:#3A4353;">Find duplicates</span>
-          <span style="background:#fff; border:1px solid #E6E8EE; border-radius:100px; padding:8px 14px; font-size:14px; color:#3A4353;">Same moment</span>
-          <span style="background:#fff; border:1px solid #E6E8EE; border-radius:100px; padding:8px 14px; font-size:14px; color:#3A4353;">Other versions</span>
+        <div class="pf-tag-list">
+          <span class="pf-search-example">Find duplicates</span>
+          <span class="pf-search-example">Same moment</span>
+          <span class="pf-search-example">Other versions</span>
         </div>
       </div>
-      <img data-zoom="1" data-full="assets/pixfinder-similar-search.webp" src="assets/pixfinder-similar-search-small.webp" width="1000" height="562" alt="PixFinder similar image search results" style="cursor:zoom-in; display:block; width:100%; height:auto; border-radius:4px; border:1px solid #E6E8EE; box-shadow:0 18px 44px -22px rgba(20,26,45,0.28);">
+      <img data-zoom="1" data-full="assets/pixfinder-similar-search.webp" src="assets/pixfinder-similar-search-small.webp" width="1000" height="562" alt="PixFinder similar image search results" class="pf-zoom-image pf-feature-image">
     </div>
   </div>
 
   <!-- FEATURE GRID (3) -->
-  <div class="pf-container" style="max-width:1180px; margin:0 auto; padding:40px 32px 80px;">
-    <div class="pf-grid-3" style="display:grid; grid-template-columns:repeat(3,1fr); gap:20px;">
-      <div style="background:#fff; border:1px solid #EAECF2; border-radius:18px; padding:30px;">
+  <div class="pf-container pf-feature-grid-section">
+    <div class="pf-grid-3 pf-feature-grid">
+      <div class="pf-card pf-feature-card">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#00A3FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"></path></svg>
-        <h4 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:19px; margin:16px 0 8px;">Multilingual, Offline</h4>
-        <p style="font-size:14.5px; line-height:1.55; color:#5A6472; margin:0;">No cloud, no translation servers. Language models run locally, so your Italian photos, Japanese chats, and English screenshots are all searchable privately.</p>
+        <h4 class="pf-h3 pf-feature-card-title">Multilingual, Offline</h4>
+        <p class="pf-card-text">No cloud, no translation servers. Language models run locally, so your Italian photos, Japanese chats, and English screenshots are all searchable privately.</p>
       </div>
-      <div style="background:#fff; border:1px solid #EAECF2; border-radius:18px; padding:30px;">
+      <div class="pf-card pf-feature-card">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#00A3FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13.5H11L10 22l8.5-11.5H12L13 2z"></path></svg>
-        <h4 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:19px; margin:16px 0 8px;">Lightning-Fast Browsing</h4>
-        <p style="font-size:14.5px; line-height:1.55; color:#5A6472; margin:0;">Smooth scrolling, quick loading, and a Windows-native look and feel. Built for huge libraries — 10,000+ images load without stutter.</p>
+        <h4 class="pf-h3 pf-feature-card-title">Lightning-Fast Browsing</h4>
+        <p class="pf-card-text">Smooth scrolling, quick loading, and a Windows-native look and feel. Built for huge libraries — 10,000+ images load without stutter.</p>
       </div>
-      <div style="background:#fff; border:1px solid #EAECF2; border-radius:18px; padding:30px;">
+      <div class="pf-card pf-feature-card">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#00A3FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"></path><path d="M9 12l2 2 4-4"></path></svg>
-        <h4 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:19px; margin:16px 0 8px;">Private by Design</h4>
-        <p style="font-size:14.5px; line-height:1.55; color:#5A6472; margin:0;">Everything runs locally on your Windows PC. No cloud upload, no account, no tracking — the 100% Offline approach you expect from a local search tool.</p>
+        <h4 class="pf-h3 pf-feature-card-title">Private by Design</h4>
+        <p class="pf-card-text">Everything runs locally on your Windows PC. No cloud upload, no account, no tracking — the 100% Offline approach you expect from a local search tool.</p>
       </div>
     </div>
   </div>
 
   <!-- DEMO VIDEO -->
-  <div id="demo" style="background:#0B0D12; color:#fff;">
-    <div class="pf-container pf-section" style="max-width:1180px; margin:0 auto; padding:80px 32px;">
-      <div style="text-align:center; margin-bottom:40px;">
-        <div style="font-size:14px; font-weight:700; color:#7FD0FF; letter-spacing:0.08em; margin-bottom:12px;">SEE IT IN ACTION</div>
-        <h2 class="pf-h2-lg" style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:40px; letter-spacing:-0.02em; margin:0;">From "where did I save that?" to found</h2>
+  <div id="demo" class="pf-demo-section">
+    <div class="pf-container pf-demo-section-inner">
+      <div class="pf-section-heading pf-demo-heading">
+        <div class="pf-eyebrow">SEE IT IN ACTION</div>
+        <h2 class="pf-h2-lg">From "where did I save that?" to found</h2>
       </div>
-      <div style="position:relative; width:100%; padding-top:56.25%; border-radius:20px; overflow:hidden; box-shadow:0 40px 90px -30px rgba(0,0,0,0.6); border:1px solid #23262E;">
-        <iframe src="https://www.youtube.com/embed/Ramz0ZcQvHc" title="PixFinder demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute; inset:0; width:100%; height:100%; border:0;"></iframe>
+      <div class="pf-video">
+        <iframe src="https://www.youtube.com/embed/Ramz0ZcQvHc" title="PixFinder demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       </div>
     </div>
   </div>
 
   <!-- GALLERY -->
-  <div class="pf-container" style="max-width:1180px; margin:0 auto; padding:72px 32px 40px;">
-    <div style="text-align:center; margin-bottom:40px;">
-      <h2 class="pf-h2" style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:34px; letter-spacing:-0.02em; margin:0;">A closer look</h2>
+  <div class="pf-container pf-gallery-section">
+    <div class="pf-section-heading pf-gallery-heading">
+      <h2 class="pf-h2">A closer look</h2>
     </div>
-    <div class="pf-grid-2" style="display:grid; grid-template-columns:1fr 1fr; gap:18px;">
-      <img data-zoom="1" data-full="assets/closer-full-interface.webp" src="assets/closer-full-interface-small.webp" width="1000" height="562" alt="PixFinder image detail view" style="cursor:zoom-in; display:block; width:100%; height:auto; border-radius:4px; border:1px solid #E6E8EE; box-shadow:0 14px 36px -20px rgba(20,26,45,0.30);">
-      <img data-zoom="1" data-full="assets/closer-korean.webp" src="assets/closer-korean-small.webp" width="1000" height="562" alt="PixFinder — Korean-language semantic search" style="cursor:zoom-in; display:block; width:100%; height:auto; border-radius:4px; border:1px solid #E6E8EE; box-shadow:0 14px 36px -20px rgba(20,26,45,0.30);">
-      <img data-zoom="1" data-full="assets/closer-cat-meme.webp" src="assets/closer-cat-meme-small.webp" width="1000" height="562" alt="PixFinder — cat meme text search" style="cursor:zoom-in; display:block; width:100%; height:auto; border-radius:4px; border:1px solid #E6E8EE; box-shadow:0 14px 36px -20px rgba(20,26,45,0.30);">
-      <img data-zoom="1" data-full="assets/closer-chill-girl.webp" src="assets/closer-chill-girl-small.webp" width="1000" height="562" alt="PixFinder — 'ran into problem' BSOD text search" style="cursor:zoom-in; display:block; width:100%; height:auto; border-radius:4px; border:1px solid #E6E8EE; box-shadow:0 14px 36px -20px rgba(20,26,45,0.30);">
-      <img data-zoom="1" data-full="assets/closer-full-interface-dark.webp" src="assets/closer-full-interface-dark-small.webp" width="1000" height="562" alt="PixFinder dark mode — mixed library results" style="cursor:zoom-in; display:block; width:100%; height:auto; border-radius:4px; border:1px solid #E6E8EE; box-shadow:0 14px 36px -20px rgba(20,26,45,0.30);">
-      <img data-zoom="1" data-full="assets/closer-night-sky-dark.webp" src="assets/closer-night-sky-dark-small.webp" width="1000" height="562" alt="PixFinder dark mode — night sky results" style="cursor:zoom-in; display:block; width:100%; height:auto; border-radius:4px; border:1px solid #E6E8EE; box-shadow:0 14px 36px -20px rgba(20,26,45,0.30);">
+    <div class="pf-grid-2 pf-gallery-grid">
+      <img data-zoom="1" data-full="assets/closer-full-interface.webp" src="assets/closer-full-interface-small.webp" width="1000" height="562" alt="PixFinder image detail view" class="pf-zoom-image pf-gallery-image">
+      <img data-zoom="1" data-full="assets/closer-korean.webp" src="assets/closer-korean-small.webp" width="1000" height="562" alt="PixFinder — Korean-language semantic search" class="pf-zoom-image pf-gallery-image">
+      <img data-zoom="1" data-full="assets/closer-cat-meme.webp" src="assets/closer-cat-meme-small.webp" width="1000" height="562" alt="PixFinder — cat meme text search" class="pf-zoom-image pf-gallery-image">
+      <img data-zoom="1" data-full="assets/closer-chill-girl.webp" src="assets/closer-chill-girl-small.webp" width="1000" height="562" alt="PixFinder — 'ran into problem' BSOD text search" class="pf-zoom-image pf-gallery-image">
+      <img data-zoom="1" data-full="assets/closer-full-interface-dark.webp" src="assets/closer-full-interface-dark-small.webp" width="1000" height="562" alt="PixFinder dark mode — mixed library results" class="pf-zoom-image pf-gallery-image">
+      <img data-zoom="1" data-full="assets/closer-night-sky-dark.webp" src="assets/closer-night-sky-dark-small.webp" width="1000" height="562" alt="PixFinder dark mode — night sky results" class="pf-zoom-image pf-gallery-image">
     </div>
   </div>
 
   <!-- PRIVACY CALLOUT -->
-  <div id="privacy" class="pf-container" style="max-width:1180px; margin:0 auto; padding:48px 32px;">
-    <div class="pf-privacy-card pf-grid-2" style="background:linear-gradient(135deg, #00A3FF, #1A237E); border-radius:26px; padding:56px; display:grid; grid-template-columns:1.3fr 1fr; gap:40px; align-items:center; color:#fff; overflow:hidden; position:relative;">
+  <div id="privacy" class="pf-container pf-privacy-section">
+    <div class="pf-privacy-card pf-grid-2">
       <div>
-        <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.16); padding:6px 13px; border-radius:100px; font-size:13px; font-weight:600; margin-bottom:20px;">
+        <div class="pf-privacy-badge">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 018 0v3"></path></svg>
           PRIVACY
         </div>
-        <h2 class="pf-h2" style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:38px; line-height:1.1; letter-spacing:-0.02em; margin:0 0 16px;">Your images never leave your PC</h2>
-        <p style="font-size:17px; line-height:1.6; opacity:0.92; margin:0; max-width:440px;">No cloud upload. No account. No tracking. Every model runs locally on Windows, so your family photos, work screenshots, and private documents stay exactly where they are.</p>
+        <h2 class="pf-h2 pf-privacy-title">Your images never leave your PC</h2>
+        <p class="pf-privacy-copy">No cloud upload. No account. No tracking. Every model runs locally on Windows, so your family photos, work screenshots, and private documents stay exactly where they are.</p>
       </div>
-      <div style="display:flex; flex-direction:column; gap:12px;">
-        <div style="background:rgba(255,255,255,0.12); border-radius:14px; padding:16px 18px; font-size:15px; font-weight:600; display:flex; align-items:center; gap:11px;"><span style="font-size:18px;">✓</span> No cloud upload, ever</div>
-        <div style="background:rgba(255,255,255,0.12); border-radius:14px; padding:16px 18px; font-size:15px; font-weight:600; display:flex; align-items:center; gap:11px;"><span style="font-size:18px;">✓</span> No account required</div>
-        <div style="background:rgba(255,255,255,0.12); border-radius:14px; padding:16px 18px; font-size:15px; font-weight:600; display:flex; align-items:center; gap:11px;"><span style="font-size:18px;">✓</span> Zero telemetry or tracking</div>
+      <div class="pf-privacy-points">
+        <div class="pf-privacy-point"><span class="pf-check">✓</span> No cloud upload, ever</div>
+        <div class="pf-privacy-point"><span class="pf-check">✓</span> No account required</div>
+        <div class="pf-privacy-point"><span class="pf-check">✓</span> Zero telemetry or tracking</div>
       </div>
     </div>
   </div>
 
   <!-- FORMATS + REQUIREMENTS -->
-  <div class="pf-container" style="max-width:1180px; margin:0 auto; padding:32px 32px 40px;">
-    <div class="pf-grid-2" style="display:grid; grid-template-columns:1fr 1fr; gap:20px;">
-      <div style="background:#fff; border:1px solid #EAECF2; border-radius:18px; padding:32px;">
-        <h4 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; margin:0 0 16px;">Supported formats</h4>
-        <div style="display:flex; gap:10px; flex-wrap:wrap;">
-          <span style="background:#E1F4FF; color:#00A3FF; border-radius:9px; padding:8px 14px; font-size:14px; font-weight:600;">JPEG</span>
-          <span style="background:#E1F4FF; color:#00A3FF; border-radius:9px; padding:8px 14px; font-size:14px; font-weight:600;">PNG</span>
-          <span style="background:#E1F4FF; color:#00A3FF; border-radius:9px; padding:8px 14px; font-size:14px; font-weight:600;">GIF <span style="font-weight:400; opacity:0.7;">(stays animated)</span></span>
-          <span style="background:#E1F4FF; color:#00A3FF; border-radius:9px; padding:8px 14px; font-size:14px; font-weight:600;">WebP</span>
-          <span style="background:#E1F4FF; color:#00A3FF; border-radius:9px; padding:8px 14px; font-size:14px; font-weight:600;">BMP</span>
-          <span style="background:#E1F4FF; color:#00A3FF; border-radius:9px; padding:8px 14px; font-size:14px; font-weight:600;">HEIC/HEIF</span>
-          <span style="background:#E1F4FF; color:#00A3FF; border-radius:9px; padding:8px 14px; font-size:14px; font-weight:600;">JPEG XL</span>
-          <span style="background:#E1F4FF; color:#00A3FF; border-radius:9px; padding:8px 14px; font-size:14px; font-weight:600;">RAW</span>          
-          <span style="background:#E1F4FF; color:#00A3FF; border-radius:9px; padding:8px 14px; font-size:14px; font-weight:600;">TIFF</span>
+  <div class="pf-container pf-details-section">
+    <div class="pf-grid-2 pf-details-grid">
+      <div class="pf-card pf-detail-card">
+        <h4 class="pf-detail-title">Supported formats</h4>
+        <div class="pf-format-list">
+          <span class="pf-format">JPEG</span>
+          <span class="pf-format">PNG</span>
+          <span class="pf-format">GIF <span class="pf-format-note">(stays animated)</span></span>
+          <span class="pf-format">WebP</span>
+          <span class="pf-format">BMP</span>
+          <span class="pf-format">HEIC/HEIF</span>
+          <span class="pf-format">JPEG XL</span>
+          <span class="pf-format">RAW</span>
+          <span class="pf-format">TIFF</span>
         </div>
       </div>
-      <div style="background:#fff; border:1px solid #EAECF2; border-radius:18px; padding:32px;">
-        <h4 style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; margin:0 0 16px;">System requirements</h4>
-        <div style="display:flex; flex-direction:column; gap:10px; font-size:15px; color:#5A6472;">
-          <div style="display:flex; justify-content:space-between; border-bottom:1px solid #F0F1F5; padding-bottom:8px;"><span>Operating system</span><span style="color:#0F1115; font-weight:600;">Windows 10 or higher</span></div>
-          <div style="display:flex; justify-content:space-between;"><span>Internet</span><span style="color:#0F1115; font-weight:600;">Not required</span></div>
+      <div class="pf-card pf-detail-card">
+        <h4 class="pf-detail-title">System requirements</h4>
+        <div class="pf-requirements">
+          <div class="pf-requirement"><span>Operating system</span><span>Windows 10 or higher</span></div>
+          <div class="pf-requirement"><span>Internet</span><span>Not required</span></div>
         </div>
       </div>
     </div>
   </div>
 
   <!-- DOWNLOAD CTA -->
-  <div id="download" class="pf-container" style="max-width:1180px; margin:0 auto; padding:56px 32px 88px;">
-    <div class="pf-cta-card" style="text-align:center; background:#fff; border:1px solid #EAECF2; border-radius:26px; padding:64px 32px; box-shadow:0 24px 60px -34px rgba(20,26,45,0.2);">
-      <h2 class="pf-h2-lg" style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:44px; letter-spacing:-0.03em; margin:0 0 16px;">Make image discovery effortless</h2>
-      <p style="font-size:18px; color:#5A6472; margin:0 auto 32px; max-width:520px;">Download PixFinder free and search your entire image collection by typing what you see.</p>
-      <a href="https://apps.microsoft.com/detail/9n7h2s8qfns6" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:11px; background:#00A3FF; color:#fff; padding:17px 32px; border-radius:14px; font-size:17px; font-weight:600; text-decoration:none; box-shadow:0 12px 30px rgba(0,163,255,0.32);">
+  <div id="download" class="pf-container pf-download-section">
+    <div class="pf-cta-card">
+      <h2 class="pf-h2-lg pf-cta-title">Make image discovery effortless</h2>
+      <p class="pf-cta-copy">Download PixFinder free and search your entire image collection by typing what you see.</p>
+      <a href="https://apps.microsoft.com/detail/9n7h2s8qfns6" target="_blank" rel="noopener" class="pf-button pf-button-primary pf-cta-button">
         <svg width="19" height="19" viewBox="0 0 24 24" fill="#fff"><path d="M3 5.6L10.2 4.6V11.4H3V5.6ZM11.2 4.4L21 3V11.4H11.2V4.4ZM3 12.4H10.2V19.2L3 18.2V12.4ZM11.2 12.4H21V21L11.2 19.6V12.4Z"></path></svg>
         Download for Windows
       </a>
-      <div style="font-size:14px; color:#9AA2AF; margin-top:16px;">Free · No account · Works offline · Windows 10+</div>
+      <div class="pf-cta-note">Free · No account · Works offline · Windows 10+</div>
     </div>
   </div>
 
   <!-- LIGHTBOX -->
-  <div id="pf-lightbox" style="display:none; position:fixed; inset:0; z-index:200; background:rgba(11,13,18,0.86); backdrop-filter:blur(6px); align-items:center; justify-content:center; padding:40px; cursor:zoom-out;">
-    <img id="pf-lightbox-img" src="" alt="" style="max-width: 100%; max-height: 100%; border-radius: 14px; box-shadow: 0 40px 100px -20px rgba(0,0,0,0.7); cursor: default">
-    <button id="pf-lightbox-close" aria-label="Close" style="position:fixed; top:24px; right:28px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.14); color:#fff; font-size:24px; line-height:1; cursor:pointer; display:flex; align-items:center; justify-content:center;">×</button>
+  <div id="pf-lightbox" class="pf-lightbox">
+    <img id="pf-lightbox-img" src="" alt="" class="pf-lightbox-image">
+    <button id="pf-lightbox-close" aria-label="Close" class="pf-lightbox-close">×</button>
   </div>
 
 <script>

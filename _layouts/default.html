@@ -21,113 +21,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body { font-family: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif; color: #0F1115; background: #FBFBFD; -webkit-font-smoothing: antialiased; }
-  ::selection { background: #FFD3C2; color: #0F1115; }
-  .pf-nav-link { color: #5A6472; text-decoration: none; font-size: 15px; transition: color .15s; }
-  .pf-nav-link:hover { color: #0F1115; }
-  .pf-release-date { margin: 8px 0 0; color: #5A6472; font-size: 14px; }
-  .pf-release-content .pf-release-date { margin-top: 20px; }
-  .pf-hero-download { flex-wrap: nowrap; }
-  .pf-hero-download > a { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 15px 20px; border: 1px solid transparent; border-radius: 12px; font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background .15s, border-color .15s; }
-  .pf-hero-download svg { flex-shrink: 0; }
-  .pf-download-store { background: #00A3FF; color: #fff; box-shadow: 0 8px 24px rgba(0,163,255,0.32); }
-  .pf-download-store:hover { background: #008FE0; }
-  .pf-hero-download > .pf-download-installer { background: #fff; color: #0F1115; border-color: #DCE1E8; }
-  .pf-hero-download > .pf-download-installer:hover { background: #F0F8FF; border-color: #00A3FF; }
-  .pf-hero-download > a:focus-visible { outline: 2px solid #00A3FF; outline-offset: 4px; }
-  @media (min-width: 761px) and (max-width: 1000px) {
-    .pf-hero-download { gap: 10px !important; }
-    .pf-hero-download > a { padding-left: 12px; padding-right: 12px; font-size: 14px; }
-  }
-  @media (max-width: 760px) {
-    .pf-hero-content { display: contents; }
-    .pf-hero-copy { order: 0; }
-    .pf-hero-copy > p { margin-bottom: 0 !important; }
-    .pf-hero-visual { order: 1; }
-    .pf-hero-download { order: 2; flex-direction: column; align-items: stretch !important; }
-    .pf-hero-download > a { width: 100%; }
-  }
-  .pf-header-download { order: 2; flex-shrink: 0; }
-  .pf-main-nav { order: 1; display: flex; align-items: center; justify-content: space-between; flex: 1; gap: 24px; }
-  .pf-nav-links { margin: 0 auto; }
-  .pf-menu-toggle { display: none; align-items: center; gap: 8px; min-height: 44px; padding: 8px 12px; border: 1px solid #EAECF2; border-radius: 10px; background: #fff; color: #0F1115; font: inherit; cursor: pointer; }
-  .pf-menu-toggle:focus-visible, .pf-main-nav a:focus-visible, .pf-header-download:focus-visible { outline: 2px solid #00A3FF; outline-offset: 4px; }
-  @media (max-width: 760px) {
-    header > .pf-container { flex-wrap: wrap; gap: 12px !important; }
-    .pf-header-download { order: 1; margin-left: auto; min-height: 44px; padding: 10px 12px !important; }
-    .pf-header-download svg { display: none; }
-    .pf-menu-toggle { order: 2; display: inline-flex; }
-    .pf-main-nav { order: 3; display: none; flex: 0 0 100%; flex-direction: column; align-items: stretch; gap: 16px; padding-top: 12px; border-top: 1px solid #EAECF2; }
-    .pf-menu-toggle[aria-expanded="true"] + .pf-main-nav { display: flex; }
-    .pf-main-nav .pf-nav-links { display: flex !important; flex-direction: column; align-items: stretch !important; gap: 0 !important; margin: 0; }
-    .pf-main-nav .pf-nav-link { display: block; padding: 12px 0; }
-  }
-  @media (max-width: 400px) {
-    header > .pf-container { gap: 8px !important; }
-    .pf-header-brand { gap: 8px !important; }
-    .pf-header-brand img { height: 28px !important; }
-    .pf-header-brand > span { font-size: 18px !important; }
-    .pf-menu-toggle { padding: 8px; }
-  }
-  @media (max-width: 760px) { .pf-container { padding-left: 20px !important; padding-right: 20px !important; } .pf-grid-2 { grid-template-columns: 1fr !important; gap: 32px !important; } .pf-grid-3 { grid-template-columns: 1fr !important; } .pf-hero { padding-top: 40px !important; padding-bottom: 32px !important; } .pf-hero-h1 { font-size: 36px !important; } .pf-h2 { font-size: 28px !important; } .pf-h2-lg { font-size: 30px !important; } .pf-hero-shot { transform: none !important; } .pf-swap-first { order: 2 !important; } .pf-privacy-card { padding: 32px 24px !important; } .pf-cta-card { padding: 40px 20px !important; } .pf-section { padding-top: 40px !important; padding-bottom: 40px !important; } .pf-footer-inner { flex-direction: column !important; align-items: flex-start !important; } }
-  .pf-snow[hidden], .pf-snow-toggle[hidden] { display: none; }
-  .pf-snow { position: fixed; inset: 0; z-index: 10; overflow: hidden; pointer-events: none; }
-  .pf-snowflake {
-    position: absolute;
-    top: -28px;
-    left: var(--left);
-    color: #3893c4;
-    font: var(--size)/1 "Segoe UI Symbol", sans-serif;
-    opacity: var(--opacity);
-    animation: pf-snowfall var(--duration) linear var(--delay) infinite;
-  }
-  .pf-snowflake:nth-child(even) { color: #fff; text-shadow: 0 0 3px #3893c4; }
-  @keyframes pf-snowfall {
-    50% { transform: translate(24px, calc(50dvh + 28px)) rotate(90deg); }
-    100% { transform: translate(-16px, calc(100dvh + 56px)) rotate(180deg); }
-  }
-  .pf-snow-toggle {
-    position: fixed;
-    right: 12px;
-    bottom: 12px;
-    z-index: 20;
-    min-height: 32px;
-    padding: 5px 10px;
-    border: 1px solid #DCE1E8;
-    border-radius: 999px;
-    background: #fff;
-    color: #36556B;
-    font: inherit;
-    font-size: 13px;
-    cursor: pointer;
-  }
-  .pf-snow-toggle:focus-visible { outline: 2px solid #00A3FF; outline-offset: 3px; }
-  @media (max-width: 760px) { .pf-snowflake:nth-child(3n) { display: none; } }
-  @media (prefers-reduced-motion: reduce), print {
-    .pf-snow, .pf-snow-toggle { display: none; }
-  }
-</style>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MK51K74FCZ"></script>
 <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-MK51K74FCZ');</script>
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "xjes7yqum1");</script>
 </head>
 <body>
-<div style="min-height:100vh; overflow-x:clip;">
+<div class="pf-site">
   {% include header.html %}
   {{ content }}
   {% include footer.html %}
 </div>
 <div class="pf-snow" aria-hidden="true" hidden>
   {% for flake in (1..28) %}
-    {% assign left = flake | times: 37 | modulo: 100 %}
-    {% assign size = flake | times: 7 | modulo: 13 | plus: 8 %}
-    {% assign duration = flake | times: 13 | modulo: 19 | plus: 12 %}
-    {% assign delay = flake | times: 11 | modulo: duration %}
-    {% assign opacity = flake | modulo: 4 | times: 0.1 | plus: 0.25 %}
-    <span class="pf-snowflake" style="--left:{{ left }}%; --size:{{ size }}px; --duration:{{ duration }}s; --delay:-{{ delay }}s; --opacity:{{ opacity }};">&#10052;&#65038;</span>
+    <span class="pf-snowflake">&#10052;&#65038;</span>
   {% endfor %}
 </div>
 <button class="pf-snow-toggle" type="button" hidden>Hide snow</button>
