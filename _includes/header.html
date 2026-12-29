@@ -21,30 +21,3 @@
     </nav>
   </div>
 </header>
-<script>
-  (() => {
-    const toggle = document.querySelector('.pf-menu-toggle');
-    const nav = document.getElementById('pf-main-nav');
-    const setMenuOpen = (open) => {
-      toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-    };
-    const closeMenu = () => setMenuOpen(false);
-    toggle.addEventListener('click', () => {
-      setMenuOpen(toggle.getAttribute('aria-expanded') !== 'true');
-    });
-    nav.addEventListener('click', (event) => {
-      if (event.target.closest('a')) closeMenu();
-    });
-    document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
-        closeMenu();
-        toggle.focus();
-      }
-    });
-    document.addEventListener('click', (event) => {
-      if (!event.target.closest('header')) closeMenu();
-    });
-    window.matchMedia('(max-width: 760px)').addEventListener('change', closeMenu);
-  })();
-</script>

@@ -233,31 +233,3 @@ description: PixFinder searches and organizes your entire image collection with 
     <img id="pf-lightbox-img" src="" alt="" class="pf-lightbox-image">
     <button id="pf-lightbox-close" aria-label="Close" class="pf-lightbox-close">×</button>
   </div>
-
-<script>
-(function () {
-  var box = document.getElementById("pf-lightbox");
-  var boxImg = document.getElementById("pf-lightbox-img");
-
-  function open(img) {
-    boxImg.src = img.getAttribute("data-full") || img.getAttribute("src");
-    boxImg.alt = img.getAttribute("alt") || "";
-    box.style.display = "flex";
-  }
-  function close() {
-    box.style.display = "none";
-    boxImg.src = "";
-  }
-
-  document.addEventListener("click", function (e) {
-    var img = e.target.closest && e.target.closest("img[data-zoom]");
-    if (img) open(img);
-  });
-  box.addEventListener("click", function (e) {
-    if (e.target !== boxImg) close();
-  });
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") close();
-  });
-})();
-</script>
