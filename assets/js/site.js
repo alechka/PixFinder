@@ -61,33 +61,3 @@ gtag('config', 'G-MK51K74FCZ');
     if (event.key === 'Escape') close();
   });
 })();
-
-(() => {
-  const snow = document.querySelector('.pf-snow');
-  const toggle = document.querySelector('.pf-snow-toggle');
-  let snowHidden = false;
-
-  try {
-    snowHidden = sessionStorage.getItem('pf-snow-hidden') === 'true';
-  } catch {
-    // Storage may be unavailable in restricted browsing contexts.
-  }
-
-  function updateSnow() {
-    snow.hidden = snowHidden;
-    toggle.textContent = snowHidden ? 'Show snow' : 'Hide snow';
-  }
-
-  toggle.addEventListener('click', () => {
-    snowHidden = !snowHidden;
-    updateSnow();
-    try {
-      sessionStorage.setItem('pf-snow-hidden', String(snowHidden));
-    } catch {
-      // Keep the current-page preference when storage is unavailable.
-    }
-  });
-
-  updateSnow();
-  toggle.hidden = false;
-})();

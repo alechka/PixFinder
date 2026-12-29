@@ -32,11 +32,10 @@
   {{ content }}
   {% include footer.html %}
 </div>
-<div class="pf-snow" aria-hidden="true" hidden>
+<div class="pf-snow" aria-hidden="true">
   {% for flake in (1..28) %}
     <span class="pf-snowflake">&#10052;&#65038;</span>
   {% endfor %}
 </div>
-<button class="pf-snow-toggle" type="button" hidden>Hide snow</button>
 </body>
 </html>
